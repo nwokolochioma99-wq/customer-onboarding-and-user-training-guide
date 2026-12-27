@@ -1,9 +1,9 @@
-# customer-onboarding-and-user-training-guide
+customer-onboarding-and-user-training-guide
 A practical guide demonstrating customer onboarding, SaaS product training, user support, customer engagement and follow-up procedures.
 
-# Customer Onboarding and User Training Guide
+Customer Onboarding and User Training Guide
 
-## 1. Project Overview
+1. Project Overview
 
 This project demonstrates a structured approach to onboarding new customers and training them to use a SaaS (Software as a Service) product.
 
